@@ -61,7 +61,7 @@ Whether you are an **ERP architect**, **FinTech/commerce engineer**, **integrati
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count.*
+*Sorted descending by GitHub_Stars_Count.*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Flagship self-hostable workflow and iPaaS automation hub uniting 400+ SaaS/ERP/database nodes, webhook triggers, custom JavaScript/Python code steps, and AI agents for order-to-cash and invoice syncs.
