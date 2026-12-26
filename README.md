@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Integrations (Sage Intacct & Sage X3 Marketplace)](https://sage.com)**  
-
-  Native cloud ERP integration ecosystem connecting Sage accounting and ERP suites with Salesforce, Shopify, Stripe, banks, payroll, and AP automation platforms via certified REST/XML APIs.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ ERP, CRM, HRIS, and database connectors with event-driven recipes, RBAC governance, and automated order-to-cash workflows.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS and ERP integration hub combining low-code visual pipelines, Master Data Hub synchronization, B2B/EDI trading partner management, and hybrid runtime Atoms.
-
-
-
-- **[Celigo](https://celigo.com)**  
-
-  iPaaS platform renowned for pre-built ERP, e-commerce, and CRM Integration Apps (NetSuite, SAP, Microsoft Dynamics, Shopify, Amazon, Salesforce) with visual flow builders and automated error handling.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable AI and universal iPaaS automation platform empowering enterprise teams to build multi-step ERP API integrations, AI agent workflows, and embedded customer connectors.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity platform bridging SAP, Oracle, NetSuite, Salesforce, and legacy mainframes via reusable Anypoint Connectors and DataWeave payload transformations.
-
-
-
-- **[Zapier Enterprise](https://zapier.com)**  
-
-  No-code workflow automation platform connecting 7,000+ cloud business, accounting, and CRM apps with SAML SSO, admin governance, and automated multi-step Zaps.
-
-
-
-- **[Codat](https://codat.io)**  
-
-  Universal business data API connecting fintechs and enterprises to 30+ accounting, ERP, banking, and commerce platforms (QuickBooks, Xero, NetSuite, Sage, Dynamics) through one normalized data model.
-
-
-
-- **[Rutter](https://rutter.com)**  
-
-  Unified Commerce and Accounting API providing normalized read/write endpoints across e-commerce storefronts (Shopify, WooCommerce, Amazon) and ERPs/accounting platforms.
-
-
-
-- **[Merge](https://merge.dev)**  
-
-  Unified API platform offering single-integration normalization across Accounting/ERP, CRM, HRIS, and Ticketing software with built-in field mapping, webhooks, and observability logs.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Sage Integrations (Sage Intacct & Sage X3 Marketplace)](https://sage.com)** | Native cloud ERP integration ecosystem connecting Sage accounting and ERP suites with Salesforce, Shopify, Stripe, banks, payroll, and AP automation platforms via certified REST/XML APIs. | Intacct: ~$10,000–$12,000/year (single user, core financials); X3: ~$100–$500/user/mo (~$25,000/year for 5-user bundle) | No self-service free tier or free trial; guided demo / scoped proof-of-concept via sales or partner |
+| **[Workato](https://workato.com)** | Enterprise Integration Platform-as-a-Service (iPaaS) uniting 1,200+ ERP, CRM, HRIS, and database connectors with event-driven recipes, RBAC governance, and automated order-to-cash workflows. | Pro: $75/mo (2,500 credits/mo, up to 3 builders) | Free tier: $0 with a one-time grant of 50,000 credits (no credit card required); custom enterprise trial via sales |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS and ERP integration hub combining low-code visual pipelines, Master Data Hub synchronization, B2B/EDI trading partner management, and hybrid runtime Atoms. | Pay-As-You-Go: $99/mo + ~$0.05 per Boomi Message | 30-day free trial ($0, full access to core integration, low-code tools, data mapping, and basic API management) |
+| **[Celigo](https://celigo.com)** | iPaaS platform renowned for pre-built ERP, e-commerce, and CRM Integration Apps (NetSuite, SAP, Microsoft Dynamics, Shopify, Amazon, Salesforce) with visual flow builders and automated error handling. | Standard Edition: ~$14,000–$15,000/year (median entry contract) | 30-day unlimited free trial; transitions to Free Forever tier limited to 2 endpoints and 1 active integration flow |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and universal iPaaS automation platform empowering enterprise teams to build multi-step ERP API integrations, AI agent workflows, and embedded customer connectors. | Tray Pro: $500/mo (3 workspaces, $100/mo usage included) | Tray Free: $0/mo (no time limit, 1 workspace, one-time $100 starter credit, unlimited builders/users) |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity platform bridging SAP, Oracle, NetSuite, Salesforce, and legacy mainframes via reusable Anypoint Connectors and DataWeave payload transformations. | $2,000/mo (billed annually) | 30-day free trial (no credit card required; sandbox access to core design, API management, and integration tools) |
+| **[Zapier Enterprise](https://zapier.com)** | No-code workflow automation platform connecting 7,000+ cloud business, accounting, and CRM apps with SAML SSO, admin governance, and automated multi-step Zaps. | Professional: $19.99/mo billed annually ($29.99/mo monthly, 750 tasks/mo); Team: $69/mo annually (2,000 tasks/mo) | Free Forever: $0/mo, 100 tasks/mo, 2-step Zaps only, 15-minute polling, core apps only, 1 user |
+| **[Codat](https://codat.io)** | Universal business data API connecting fintechs and enterprises to 30+ accounting, ERP, banking, and commerce platforms (QuickBooks, Xero, NetSuite, Sage, Dynamics) through one normalized data model. | ~$30/mo entry developer packages (production scale requires annual platform fee + active linked accounts) | Permanent free developer sandbox (test companies & mock data, no credit card); no time-bound production free trial |
+| **[Rutter](https://rutter.com)** | Unified Commerce and Accounting API providing normalized read/write endpoints across e-commerce storefronts (Shopify, WooCommerce, Amazon) and ERPs/accounting platforms. | Custom quote (annual contracts typically start in mid-five figures) | 30-day free Starter/Sandbox trial (core APIs & sandbox data; enterprise ERPs like NetSuite/Sage Intacct excluded) |
+| **[Merge](https://merge.dev)** | Unified API platform offering single-integration normalization across Accounting/ERP, CRM, HRIS, and Ticketing software with built-in field mapping, webhooks, and observability logs. | Launch: $650/mo (up to 10 production Linked Accounts; $65/mo per additional account) | Free Forever (Launch): $0/mo for up to 3 production Linked Accounts |
 
 
 
